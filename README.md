@@ -1,10 +1,16 @@
-# Instagram Unfollowers Checker
+# 📸 Instagram Unfollowers Checker
 
-Find out who you follow on Instagram that **doesn't follow you back** and get a clean HTML report and a CSV.
+Find out who you follow on Instagram that **doesn't follow you back**.
 
--  **No password needed.** It uses Instagram's official data export, so there's no login, no scraping and no risk of your account getting flagged.
--  **Pure Python.** No dependencies to install.
-- **Report** with stats, a searchable list, profile links and the date you followed each account. Also lists people who follow you but you don't follow back.
+## 👉 Use it online (easiest): **https://safaazaoui.github.io/instagram-unfollowers/**
+
+1. Download your Instagram data (steps below, also shown on the site)
+2. Open the site and drop in the `.zip` file
+3. Done. See who doesn't follow you back, search the list, open profiles and download a CSV
+
+🔒 **Private by design.** The website runs entirely in your browser. Your file is never uploaded anywhere, and you never enter your password.
+
+---
 
 ## 1. Get your Instagram data (one time, ~5–30 min)
 
@@ -14,7 +20,7 @@ Find out who you follow on Instagram that **doesn't follow you back** and get a 
 4. Date range: **All time** · Format: **JSON** (HTML works too)
 5. **Create files**. Instagram emails you when the file is ready. Download the `.zip`.
 
-## 2. Run it
+## 2. Or run it on your computer (Python)
 
 ```bash
 python3 unfollowers.py path/to/instagram-export.zip -u your_username
@@ -51,5 +57,8 @@ You don't follow back:  1
 `reports/` and `*.zip` are git-ignored so your personal data never gets committed.
 
 ## How it works
+
+The website (`index.html`) and the Python script use the same logic. The site reads the zip with the browser's built-in decompression, so it has no dependencies and no server.
+
 
 The script reads `followers_*.json` and `following.json` from the export (zip or unzipped folder), normalizes usernames across Instagram's different export formats, and computes the set difference `following − followers`.
