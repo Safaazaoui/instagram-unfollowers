@@ -1,14 +1,14 @@
-# 📸 Instagram Unfollowers Checker
+# Instagram Unfollowers Checker
 
 Find out who you follow on Instagram that **doesn't follow you back**.
 
-## 👉 Use it online (easiest): **https://safaazaoui.github.io/instagram-unfollowers/**
+## Use it online (easiest): **https://safaazaoui.github.io/instagram-unfollowers/**
 
 1. Download your Instagram data (steps below, also shown on the site)
 2. Open the site and drop in the `.zip` file
 3. Done. See who doesn't follow you back, search the list, open profiles and download a CSV
 
-🔒 **Private by design.** The website runs entirely in your browser. Your file is never uploaded anywhere, and you never enter your password.
+**Private by design.** The website runs entirely in your browser. Your file is never uploaded anywhere, and you never enter your password.
 
 ---
 

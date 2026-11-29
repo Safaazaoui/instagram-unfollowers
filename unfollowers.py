@@ -147,7 +147,7 @@ def write_html(path: Path, username: str, followers: int, following: int,
                not_back: list[Account], fans: list[Account]) -> None:
     def rows(accts: list[Account]) -> str:
         if not accts:
-            return '<tr><td colspan="3" class="empty">Nobody here 🎉</td></tr>'
+            return '<tr><td colspan="3" class="empty">Nobody here</td></tr>'
         return "\n".join(
             f'<tr><td>{i}</td><td><a href="{html.escape(a.url)}" target="_blank">@{html.escape(a.username)}</a></td>'
             f"<td>{a.followed_date or '—'}</td></tr>"
@@ -218,7 +218,7 @@ def main() -> None:
     ap.add_argument("--no-open", action="store_true", help="Don't open the report in a browser")
     args = ap.parse_args()
 
-    print("📸 Instagram Unfollowers Checker\n")
+    print("Instagram Unfollowers Checker\n")
     username = (args.username or input("Your Instagram username: ")).strip().lstrip("@") or "me"
     export = args.export or input("Path to your Instagram export (.zip or folder): ").strip().strip("'\"")
     export_path = Path(export).expanduser()
@@ -246,8 +246,8 @@ def main() -> None:
         print(f"  @{a.username}")
     if len(not_back) > 20:
         print(f"  ... and {len(not_back) - 20} more (see report)")
-    print(f"\n✅ HTML report: {html_path.resolve()}")
-    print(f"✅ CSV list:    {csv_path.resolve()}")
+    print(f"\nHTML report: {html_path.resolve()}")
+    print(f"CSV list:    {csv_path.resolve()}")
 
     if not args.no_open:
         webbrowser.open(html_path.resolve().as_uri())
