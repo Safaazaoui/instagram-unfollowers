@@ -1,10 +1,10 @@
-# 📸 Instagram Unfollowers Checker
+# Instagram Unfollowers Checker
 
 Find out who you follow on Instagram that **doesn't follow you back** and get a clean HTML report and a CSV.
 
-- 🔒 **No password needed.** It uses Instagram's official data export, so there's no login, no scraping and no risk of your account getting flagged.
-- 🐍 **Pure Python.** No dependencies to install.
-- 📊 **Report** with stats, a searchable list, profile links and the date you followed each account. Also lists people who follow you but you don't follow back.
+-  **No password needed.** It uses Instagram's official data export, so there's no login, no scraping and no risk of your account getting flagged.
+-  **Pure Python.** No dependencies to install.
+- **Report** with stats, a searchable list, profile links and the date you followed each account. Also lists people who follow you but you don't follow back.
 
 ## 1. Get your Instagram data (one time, ~5–30 min)
 
