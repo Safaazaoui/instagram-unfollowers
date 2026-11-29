@@ -1,0 +1,6 @@
+{"relationships_following": [
+  {"title": "alice", "string_list_data": [{"href": "https://www.instagram.com/_u/alice", "timestamp": 1699000000}]},
+  {"title": "bob", "string_list_data": [{"href": "https://www.instagram.com/_u/bob", "timestamp": 1704000000}]},
+  {"title": "celebrity", "string_list_data": [{"href": "https://www.instagram.com/_u/celebrity", "timestamp": 1690000000}]},
+  {"title": "old_friend", "string_list_data": [{"href": "https://www.instagram.com/_u/old_friend", "timestamp": 1680000000}]}
+]}

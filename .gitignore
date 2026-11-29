@@ -1,0 +1,7 @@
+# Your personal data - never commit it
+reports/
+*.zip
+instagram-*/
+__pycache__/
+.DS_Store
+.venv/
